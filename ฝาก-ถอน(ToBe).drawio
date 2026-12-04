@@ -1,0 +1,100 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="QyZE7_JlNAsdpYMu2DiL">
+    <mxGraphModel dx="1776" dy="1224" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="n5eHq8hTUwGLv-eQhIEG-4" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=30;" value="ฝาก / ถอน เงิน To Be" vertex="1">
+          <mxGeometry height="30" width="370" x="230" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="K_Mrs-j_edpFP1cRCqTV-1" edge="1" parent="1" source="n5eHq8hTUwGLv-eQhIEG-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="n5eHq8hTUwGLv-eQhIEG-11">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="n5eHq8hTUwGLv-eQhIEG-8" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=17;" value="สมัครสมาชิกสหกรณ์" vertex="1">
+          <mxGeometry height="60" width="120" x="90" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="n5eHq8hTUwGLv-eQhIEG-13" edge="1" parent="1" source="n5eHq8hTUwGLv-eQhIEG-11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;" target="n5eHq8hTUwGLv-eQhIEG-12">
+          <mxGeometry relative="1" x="0.0694" as="geometry">
+            <Array as="points">
+              <mxPoint x="646" y="250" />
+              <mxPoint x="150" y="250" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="n5eHq8hTUwGLv-eQhIEG-11" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=17;" value="จัดการทะเบียนสมาชิก" vertex="1">
+          <mxGeometry height="60" width="160" x="566" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="n5eHq8hTUwGLv-eQhIEG-17" edge="1" parent="1" source="n5eHq8hTUwGLv-eQhIEG-12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;" target="n5eHq8hTUwGLv-eQhIEG-25">
+          <mxGeometry relative="1" x="-0.0345" as="geometry" />
+        </mxCell>
+        <mxCell id="K_Mrs-j_edpFP1cRCqTV-11" connectable="0" parent="n5eHq8hTUwGLv-eQhIEG-17" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontColor,fontStyle,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;defaultLabelBackgroundColor=page;fontSize=17;" value="ฝากเงิน" vertex="1">
+          <mxGeometry relative="1" x="-0.0729" y="4" as="geometry">
+            <mxPoint x="6" y="-16" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="K_Mrs-j_edpFP1cRCqTV-13" edge="1" parent="1" source="n5eHq8hTUwGLv-eQhIEG-12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="K_Mrs-j_edpFP1cRCqTV-26">
+          <mxGeometry relative="1" x="0.6" as="geometry">
+            <mxPoint x="180" y="490" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="K_Mrs-j_edpFP1cRCqTV-14" connectable="0" parent="K_Mrs-j_edpFP1cRCqTV-13" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontColor,fontStyle,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;defaultLabelBackgroundColor=page;labelPadding=0 4;fontSize=17;" value="ถอน" vertex="1">
+          <mxGeometry relative="1" x="0.725" y="1" as="geometry">
+            <mxPoint x="29" y="-36" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="n5eHq8hTUwGLv-eQhIEG-12" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=17;" value="กรอกรายละเอียดธุรกรรม (จำนวน, ฝาก / ถอน)" vertex="1">
+          <mxGeometry height="60" width="120" x="90" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="K_Mrs-j_edpFP1cRCqTV-5" edge="1" parent="1" source="n5eHq8hTUwGLv-eQhIEG-25" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="n5eHq8hTUwGLv-eQhIEG-28">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="746" y="330" />
+              <mxPoint x="746" y="710" />
+              <mxPoint x="646" y="710" />
+            </Array>
+            <mxPoint x="866" y="330" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="n5eHq8hTUwGLv-eQhIEG-25" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=17;" value="รับเงินฝากเเละบันทึกผล" vertex="1">
+          <mxGeometry height="60" width="140" x="576" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="n5eHq8hTUwGLv-eQhIEG-28" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fontSize=17;" value="สิ้นสุด (Ademin สามารถตรวจสอบ Audit log ของธุรกรรมได้)" vertex="1">
+          <mxGeometry height="100" width="360" x="466" y="800" as="geometry" />
+        </mxCell>
+        <mxCell id="K_Mrs-j_edpFP1cRCqTV-31" edge="1" parent="1" source="K_Mrs-j_edpFP1cRCqTV-12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="n5eHq8hTUwGLv-eQhIEG-28">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="K_Mrs-j_edpFP1cRCqTV-12" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=17;" value="มอบเงินให้ผู้ถอนเเละบันทึกผล, ยอดคงเหลือ" vertex="1">
+          <mxGeometry height="70" width="160" x="566" y="500" as="geometry" />
+        </mxCell>
+        <mxCell id="K_Mrs-j_edpFP1cRCqTV-24" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=25;" value="ผู้ฝาก / ถอน" vertex="1">
+          <mxGeometry height="30" width="170" x="65" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="K_Mrs-j_edpFP1cRCqTV-25" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=25;" value="เจ้าหน้าที่สหกรณ์" vertex="1">
+          <mxGeometry height="30" width="205" x="543.5" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="K_Mrs-j_edpFP1cRCqTV-27" edge="1" parent="1" source="K_Mrs-j_edpFP1cRCqTV-26" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="K_Mrs-j_edpFP1cRCqTV-12">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="566" y="535" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="K_Mrs-j_edpFP1cRCqTV-28" connectable="0" parent="K_Mrs-j_edpFP1cRCqTV-27" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="จำนวนเงินมากพอ" vertex="1">
+          <mxGeometry relative="1" x="0.2423" y="1" as="geometry">
+            <mxPoint x="-41" y="-14" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="K_Mrs-j_edpFP1cRCqTV-30" edge="1" parent="1" source="K_Mrs-j_edpFP1cRCqTV-26" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="K_Mrs-j_edpFP1cRCqTV-29">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="K_Mrs-j_edpFP1cRCqTV-26" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;" value="&lt;span style=&quot;font-size: 17px;&quot;&gt;ตรวจสอบจำนวนเงินฝาก&lt;/span&gt;" vertex="1">
+          <mxGeometry height="150" width="185" x="57.5" y="460" as="geometry" />
+        </mxCell>
+        <mxCell id="K_Mrs-j_edpFP1cRCqTV-29" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fontSize=17;" value="สิ้นสุด (จำนวนเงินไม่พอไม่สามารถถอนได้)" vertex="1">
+          <mxGeometry height="80" width="300" y="820" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
