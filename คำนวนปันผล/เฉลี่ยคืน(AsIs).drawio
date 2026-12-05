@@ -1,0 +1,39 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="QyZE7_JlNAsdpYMu2DiL">
+    <mxGraphModel dx="1776" dy="1224" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="n5eHq8hTUwGLv-eQhIEG-3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fontSize=15;" value="เจ้าหน้าที่สหกรณ์" vertex="1">
+          <mxGeometry height="40" width="120" x="365" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="n5eHq8hTUwGLv-eQhIEG-4" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=17;" value="คำนวณเฉลี่ยคืน / ปันผล As is" vertex="1">
+          <mxGeometry height="30" width="370" x="240" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="dEE3LTNYSfJ_jkQD1-6_-2" edge="1" parent="1" source="n5eHq8hTUwGLv-eQhIEG-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="dEE3LTNYSfJ_jkQD1-6_-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="n5eHq8hTUwGLv-eQhIEG-8" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="รวบรวมข้อมูลหุ้นเเละการจ่ายเงินกู้ตามของสมาชิก" vertex="1">
+          <mxGeometry height="60" width="120" x="365" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="n5eHq8hTUwGLv-eQhIEG-28" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="สิ้นสุด" vertex="1">
+          <mxGeometry height="60" width="70" x="390" y="670" as="geometry" />
+        </mxCell>
+        <mxCell id="dEE3LTNYSfJ_jkQD1-6_-5" edge="1" parent="1" source="dEE3LTNYSfJ_jkQD1-6_-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="aV2xvu8gmtWgHWJo01AE-1">
+          <mxGeometry relative="1" x="-0.15" as="geometry">
+            <mxPoint x="425" y="470" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dEE3LTNYSfJ_jkQD1-6_-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="คำนวนปันผล / เฉลี่ยคืนใน Excel" vertex="1">
+          <mxGeometry height="60" width="120" x="365" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="aV2xvu8gmtWgHWJo01AE-2" edge="1" parent="1" source="aV2xvu8gmtWgHWJo01AE-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="n5eHq8hTUwGLv-eQhIEG-28">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="aV2xvu8gmtWgHWJo01AE-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="ตรวจสอบผลการคำนวน" vertex="1">
+          <mxGeometry height="60" width="120" x="365" y="470" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
