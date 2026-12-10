@@ -1,0 +1,109 @@
+<mxfile host="app.diagrams.net" agent="ChatGPT">
+  <diagram id="coopsave-loan-flow" name="Loan Application">
+    <mxGraphModel dx="2438" dy="1429" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="1654" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="start" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=14;" value="เริ่มต้น" vertex="1">
+          <mxGeometry height="50" width="150" x="450" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="apply" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=13;spacing=8;" value="สมาชิกยื่นคำขอกู้ผ่านระบบ" vertex="1">
+          <mxGeometry height="65" width="270" x="390" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="eligibility" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=13;spacing=8;" value="ระบบตรวจสอบสิทธิ์กู้&lt;br&gt;&lt;br&gt;• วงเงินตามหุ้นและเงินเดือน&lt;br&gt;• เงินเดือนคงเหลือหลังหัก ≥ 30%&lt;br&gt;• ผู้ค้ำประกันค้ำได้ไม่เกิน 3 สัญญา" vertex="1">
+          <mxGeometry height="135" width="390" x="330" y="225" as="geometry" />
+        </mxCell>
+        <mxCell id="eligible" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=13;spacing=6;" value="ผ่านเงื่อนไข&lt;br&gt;หรือไม่?" vertex="1">
+          <mxGeometry height="110" width="200" x="425" y="410" as="geometry" />
+        </mxCell>
+        <mxCell id="noteligible" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=13;spacing=8;" value="แจ้งสมาชิกว่าไม่ผ่าน&lt;br&gt;เงื่อนไขการกู้" vertex="1">
+          <mxGeometry height="65" width="250" x="35" y="435" as="geometry" />
+        </mxCell>
+        <mxCell id="end1" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=14;" value="สิ้นสุด" vertex="1">
+          <mxGeometry height="50" width="150" x="85" y="550" as="geometry" />
+        </mxCell>
+        <mxCell id="guarantee" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=13;spacing=8;" value="ส่งคำขอให้ผู้ค้ำประกันยืนยันผ่านระบบ" vertex="1">
+          <mxGeometry height="65" width="300" x="750" y="430" as="geometry" />
+        </mxCell>
+        <mxCell id="notifyguarantor" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=13;spacing=8;" value="แจ้งเตือนคำขอค้ำประกันทางอีเมล" vertex="1">
+          <mxGeometry height="65" width="300" x="750" y="535" as="geometry" />
+        </mxCell>
+        <mxCell id="confirm" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=13;spacing=8;" value="ผู้ค้ำประกันยืนยันผ่านระบบ" vertex="1">
+          <mxGeometry height="65" width="300" x="750" y="640" as="geometry" />
+        </mxCell>
+        <mxCell id="staff" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=13;spacing=8;" value="เจ้าหน้าที่ตรวจสอบเอกสาร" vertex="1">
+          <mxGeometry height="65" width="300" x="750" y="745" as="geometry" />
+        </mxCell>
+        <mxCell id="committee" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=13;spacing=8;" value="คณะกรรมการพิจารณาคำขอ&lt;br&gt;ตามรอบการประชุม" vertex="1">
+          <mxGeometry height="75" width="300" x="750" y="850" as="geometry" />
+        </mxCell>
+        <mxCell id="approved" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=13;spacing=6;" value="อนุมัติหรือไม่?" vertex="1">
+          <mxGeometry height="110" width="200" x="800" y="970" as="geometry" />
+        </mxCell>
+        <mxCell id="yes" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=13;spacing=8;" value="บันทึกผลการอนุมัติ" vertex="1">
+          <mxGeometry height="65" width="230" x="650" y="1135" as="geometry" />
+        </mxCell>
+        <mxCell id="no" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=13;spacing=8;" value="บันทึกผลการไม่อนุมัติ" vertex="1">
+          <mxGeometry height="65" width="230" x="930" y="1135" as="geometry" />
+        </mxCell>
+        <mxCell id="notify" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=13;spacing=8;" value="แจ้งผลการพิจารณาแก่สมาชิก&lt;br&gt;ทางอีเมล" vertex="1">
+          <mxGeometry height="65" width="270" x="780" y="1250" as="geometry" />
+        </mxCell>
+        <mxCell id="end2" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=14;" value="สิ้นสุด" vertex="1">
+          <mxGeometry height="50" width="150" x="840" y="1360" as="geometry" />
+        </mxCell>
+        <mxCell id="caveat" parent="1" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=12;" value="หมายเหตุ: รายละเอียดกรณีผู้ค้ำไม่ยืนยัน และกรณีเอกสารไม่ผ่าน&lt;br&gt;ยังไม่มีระบุชัดเจนใน Project Brief จึงต้องยืนยันกับลูกค้า" vertex="1">
+          <mxGeometry height="95" width="560" x="40" y="700" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" edge="1" parent="1" source="start" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;" target="apply" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" edge="1" parent="1" source="apply" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;" target="eligibility" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" edge="1" parent="1" source="eligibility" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;" target="eligible" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" edge="1" parent="1" source="eligible" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;" target="noteligible" value="ไม่ผ่าน">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e5" edge="1" parent="1" source="noteligible" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;" target="end1" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e6" edge="1" parent="1" source="eligible" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;" target="guarantee" value="ผ่าน">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e7" edge="1" parent="1" source="guarantee" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;" target="notifyguarantor" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e8" edge="1" parent="1" source="notifyguarantor" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;" target="confirm" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e9" edge="1" parent="1" source="confirm" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;" target="staff" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e10" edge="1" parent="1" source="staff" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;" target="committee" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e11" edge="1" parent="1" source="committee" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;" target="approved" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e12" edge="1" parent="1" source="approved" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;" target="yes" value="อนุมัติ">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e13" edge="1" parent="1" source="approved" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;" target="no" value="ไม่อนุมัติ">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e14" edge="1" parent="1" source="yes" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;" target="notify" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e15" edge="1" parent="1" source="no" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;" target="notify" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e16" edge="1" parent="1" source="notify" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;" target="end2" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
