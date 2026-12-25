@@ -1,0 +1,462 @@
+<mxfile host="app.diagrams.net" compressed="false" pages="4">
+  <diagram name="01 Identity &amp; Member Management" id="d51de3f6d7204d4c">
+    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="1036" pageHeight="1089" background="#ffffff" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Tahoma;align=center;verticalAlign=middle;text;strokeColor=none;fillColor=none;fontSize=25;fontStyle=1;" value="Identity &amp; Member Management — As-Is" vertex="1">
+          <mxGeometry height="44" width="956" x="40" y="15" as="geometry" />
+        </mxCell>
+        <mxCell id="p0_bg" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Tahoma;align=center;verticalAlign=middle;rounded=0;strokeColor=#a7a7a7;fillColor=#ffffff;movable=0;resizable=0;deletable=0;" value="" vertex="1">
+          <mxGeometry height="919" width="956" x="40" y="124" as="geometry" />
+        </mxCell>
+        <mxCell id="p0_role0" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Tahoma;align=center;verticalAlign=middle;rounded=1;fillColor=#f5f5f5;strokeColor=#777777;fontSize=15;fontStyle=1;" value="สมาชิก" vertex="1">
+          <mxGeometry height="40" width="244" x="96" y="189" as="geometry" />
+        </mxCell>
+        <mxCell id="p0_role1" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Tahoma;align=center;verticalAlign=middle;rounded=1;fillColor=#f5f5f5;strokeColor=#777777;fontSize=15;fontStyle=1;" value="เจ้าหน้าที่สหกรณ์" vertex="1">
+          <mxGeometry height="40" width="244" x="396" y="189" as="geometry" />
+        </mxCell>
+        <mxCell id="p0_lane1" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Tahoma;align=center;verticalAlign=middle;fillColor=#e2e2e2;strokeColor=none;movable=0;resizable=0;selectable=0;" value="" vertex="1">
+          <mxGeometry height="709" width="1" x="368" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="p0_role2" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Tahoma;align=center;verticalAlign=middle;rounded=1;fillColor=#f5f5f5;strokeColor=#777777;fontSize=15;fontStyle=1;" value="ระบบเดิม" vertex="1">
+          <mxGeometry height="40" width="244" x="696" y="189" as="geometry" />
+        </mxCell>
+        <mxCell id="p0_lane2" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Tahoma;align=center;verticalAlign=middle;fillColor=#e2e2e2;strokeColor=none;movable=0;resizable=0;selectable=0;" value="" vertex="1">
+          <mxGeometry height="709" width="1" x="668" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="p0_start" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Tahoma;align=center;verticalAlign=middle;fontSize=14;strokeColor=#444444;strokeWidth=1.2;fillColor=#ffffff;spacing=5;ellipse;fillColor=#f1f1f1;fontStyle=1;" value="เริ่มต้น" vertex="1">
+          <mxGeometry height="50" width="148" x="144" y="277" as="geometry" />
+        </mxCell>
+        <mxCell id="p0_contact" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Tahoma;align=center;verticalAlign=middle;fontSize=14;strokeColor=#444444;strokeWidth=1.2;fillColor=#ffffff;spacing=5;rounded=0;dashed=1;dashPattern=5 4;strokeColor=#777777;fillColor=#fafafa;" value="แจ้งสมัคร ลาออก เสียชีวิต&lt;br&gt;หรือขอแก้ไข/สอบถามข้อมูล" vertex="1">
+          <mxGeometry height="74" width="236" x="100" y="381" as="geometry" />
+        </mxCell>
+        <mxCell id="p0_process" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Tahoma;align=center;verticalAlign=middle;fontSize=14;strokeColor=#444444;strokeWidth=1.2;fillColor=#ffffff;spacing=5;rounded=0;dashed=1;dashPattern=5 4;strokeColor=#777777;fillColor=#fafafa;" value="ตรวจและดำเนินการทะเบียน&lt;br&gt;ตามขั้นตอนของสหกรณ์เดิม" vertex="1">
+          <mxGeometry height="74" width="236" x="400" y="497" as="geometry" />
+        </mxCell>
+        <mxCell id="p0_old" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Tahoma;align=center;verticalAlign=middle;fontSize=14;strokeColor=#444444;strokeWidth=1.2;fillColor=#ffffff;spacing=5;rounded=0;dashed=1;dashPattern=5 4;strokeColor=#777777;fillColor=#fafafa;" value="ค้นหา/บันทึกทะเบียน&lt;br&gt;ในโปรแกรมเดิม" vertex="1">
+          <mxGeometry height="74" width="236" x="700" y="613" as="geometry" />
+        </mxCell>
+        <mxCell id="p0_respond" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Tahoma;align=center;verticalAlign=middle;fontSize=14;strokeColor=#444444;strokeWidth=1.2;fillColor=#ffffff;spacing=5;rounded=0;dashed=1;dashPattern=5 4;strokeColor=#777777;fillColor=#fafafa;" value="แจ้งผลหรือข้อมูลแก่สมาชิก" vertex="1">
+          <mxGeometry height="74" width="236" x="400" y="729" as="geometry" />
+        </mxCell>
+        <mxCell id="p0_end" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Tahoma;align=center;verticalAlign=middle;fontSize=14;strokeColor=#444444;strokeWidth=1.2;fillColor=#ffffff;spacing=5;ellipse;fillColor=#f1f1f1;fontStyle=1;" value="สิ้นสุด" vertex="1">
+          <mxGeometry height="50" width="148" x="144" y="857" as="geometry" />
+        </mxCell>
+        <mxCell id="p0_edge0" edge="1" parent="1" source="p0_start" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#444444;strokeWidth=1.1;fontSize=13;fontFamily=Tahoma;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitDx=0;exitDy=0;entryDx=0;entryDy=0;" target="p0_contact" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p0_edge1" edge="1" parent="1" source="p0_contact" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#444444;strokeWidth=1.1;fontSize=13;fontFamily=Tahoma;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitDx=0;exitDy=0;entryDx=0;entryDy=0;" target="p0_process" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="218" y="476" />
+              <mxPoint x="518" y="476" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p0_edge2" edge="1" parent="1" source="p0_process" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#444444;strokeWidth=1.1;fontSize=13;fontFamily=Tahoma;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitDx=0;exitDy=0;entryDx=0;entryDy=0;" target="p0_old" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="518" y="592" />
+              <mxPoint x="818" y="592" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p0_edge3" edge="1" parent="1" source="p0_old" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#444444;strokeWidth=1.1;fontSize=13;fontFamily=Tahoma;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitDx=0;exitDy=0;entryDx=0;entryDy=0;" target="p0_respond" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="818" y="708" />
+              <mxPoint x="518" y="708" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p0_edge4" edge="1" parent="1" source="p0_respond" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#444444;strokeWidth=1.1;fontSize=13;fontFamily=Tahoma;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitDx=0;exitDy=0;entryDx=0;entryDy=0;" target="p0_end" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="518" y="830" />
+              <mxPoint x="218" y="830" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="02 Share &amp; Deposit" id="88d05273acb04108">
+    <mxGraphModel dx="2020" dy="1184" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2026" pageHeight="1205" background="#ffffff" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Tahoma;align=center;verticalAlign=middle;text;strokeColor=none;fillColor=none;fontSize=25;fontStyle=1;" value="Share &amp; Deposit — As-Is" vertex="1">
+          <mxGeometry height="44" width="1946" x="40" y="15" as="geometry" />
+        </mxCell>
+        <mxCell id="p0_bg" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Tahoma;align=center;verticalAlign=middle;rounded=0;strokeColor=#a7a7a7;fillColor=#ffffff;movable=0;resizable=0;deletable=0;" value="" vertex="1">
+          <mxGeometry height="919" width="956" x="40" y="124" as="geometry" />
+        </mxCell>
+        <mxCell id="p0_role0" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Tahoma;align=center;verticalAlign=middle;rounded=1;fillColor=#f5f5f5;strokeColor=#777777;fontSize=15;fontStyle=1;" value="สมาชิก" vertex="1">
+          <mxGeometry height="40" width="244" x="96" y="189" as="geometry" />
+        </mxCell>
+        <mxCell id="p0_role1" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Tahoma;align=center;verticalAlign=middle;rounded=1;fillColor=#f5f5f5;strokeColor=#777777;fontSize=15;fontStyle=1;" value="เจ้าหน้าที่สหกรณ์" vertex="1">
+          <mxGeometry height="40" width="244" x="396" y="189" as="geometry" />
+        </mxCell>
+        <mxCell id="p0_lane1" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Tahoma;align=center;verticalAlign=middle;fillColor=#e2e2e2;strokeColor=none;movable=0;resizable=0;selectable=0;" value="" vertex="1">
+          <mxGeometry height="709" width="1" x="368" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="p0_role2" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Tahoma;align=center;verticalAlign=middle;rounded=1;fillColor=#f5f5f5;strokeColor=#777777;fontSize=15;fontStyle=1;" value="ระบบเดิม" vertex="1">
+          <mxGeometry height="40" width="244" x="696" y="189" as="geometry" />
+        </mxCell>
+        <mxCell id="p0_lane2" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Tahoma;align=center;verticalAlign=middle;fillColor=#e2e2e2;strokeColor=none;movable=0;resizable=0;selectable=0;" value="" vertex="1">
+          <mxGeometry height="709" width="1" x="668" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="p0_start" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Tahoma;align=center;verticalAlign=middle;fontSize=14;strokeColor=#444444;strokeWidth=1.2;fillColor=#ffffff;spacing=5;ellipse;fillColor=#f1f1f1;fontStyle=1;" value="เริ่มต้น" vertex="1">
+          <mxGeometry height="50" width="148" x="144" y="277" as="geometry" />
+        </mxCell>
+        <mxCell id="p0_request" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Tahoma;align=center;verticalAlign=middle;fontSize=14;strokeColor=#444444;strokeWidth=1.2;fillColor=#ffffff;spacing=5;rounded=0;dashed=1;dashPattern=5 4;strokeColor=#777777;fillColor=#fafafa;" value="แจ้งทำรายการหุ้นหรือเงินฝาก&lt;br&gt;ฝาก/ถอน/สอบถามยอด" vertex="1">
+          <mxGeometry height="74" width="236" x="100" y="381" as="geometry" />
+        </mxCell>
+        <mxCell id="p0_check" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Tahoma;align=center;verticalAlign=middle;fontSize=14;strokeColor=#444444;strokeWidth=1.2;fillColor=#ffffff;spacing=5;rounded=0;dashed=1;dashPattern=5 4;strokeColor=#777777;fillColor=#fafafa;" value="ตรวจข้อมูลและดำเนินธุรกรรม&lt;br&gt;ตามวิธีเดิม" vertex="1">
+          <mxGeometry height="74" width="236" x="400" y="497" as="geometry" />
+        </mxCell>
+        <mxCell id="p0_update" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Tahoma;align=center;verticalAlign=middle;fontSize=14;strokeColor=#444444;strokeWidth=1.2;fillColor=#ffffff;spacing=5;rounded=0;dashed=1;dashPattern=5 4;strokeColor=#777777;fillColor=#fafafa;" value="บันทึกหรือปรับยอด&lt;br&gt;หุ้นและเงินฝาก" vertex="1">
+          <mxGeometry height="74" width="236" x="700" y="613" as="geometry" />
+        </mxCell>
+        <mxCell id="p0_report" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Tahoma;align=center;verticalAlign=middle;fontSize=14;strokeColor=#444444;strokeWidth=1.2;fillColor=#ffffff;spacing=5;rounded=0;dashed=1;dashPattern=5 4;strokeColor=#777777;fillColor=#fafafa;" value="แจ้งผลหรือยอดแก่สมาชิก" vertex="1">
+          <mxGeometry height="74" width="236" x="400" y="729" as="geometry" />
+        </mxCell>
+        <mxCell id="p0_end" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Tahoma;align=center;verticalAlign=middle;fontSize=14;strokeColor=#444444;strokeWidth=1.2;fillColor=#ffffff;spacing=5;ellipse;fillColor=#f1f1f1;fontStyle=1;" value="สิ้นสุด" vertex="1">
+          <mxGeometry height="50" width="148" x="144" y="857" as="geometry" />
+        </mxCell>
+        <mxCell id="p0_edge0" edge="1" parent="1" source="p0_start" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#444444;strokeWidth=1.1;fontSize=13;fontFamily=Tahoma;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitDx=0;exitDy=0;entryDx=0;entryDy=0;" target="p0_request" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p0_edge1" edge="1" parent="1" source="p0_request" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#444444;strokeWidth=1.1;fontSize=13;fontFamily=Tahoma;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitDx=0;exitDy=0;entryDx=0;entryDy=0;" target="p0_check" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="218" y="476" />
+              <mxPoint x="518" y="476" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p0_edge2" edge="1" parent="1" source="p0_check" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#444444;strokeWidth=1.1;fontSize=13;fontFamily=Tahoma;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitDx=0;exitDy=0;entryDx=0;entryDy=0;" target="p0_update" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="518" y="592" />
+              <mxPoint x="818" y="592" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p0_edge3" edge="1" parent="1" source="p0_update" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#444444;strokeWidth=1.1;fontSize=13;fontFamily=Tahoma;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitDx=0;exitDy=0;entryDx=0;entryDy=0;" target="p0_report" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="818" y="708" />
+              <mxPoint x="518" y="708" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p0_edge4" edge="1" parent="1" source="p0_report" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#444444;strokeWidth=1.1;fontSize=13;fontFamily=Tahoma;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitDx=0;exitDy=0;entryDx=0;entryDy=0;" target="p0_end" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="518" y="830" />
+              <mxPoint x="218" y="830" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p1_bg" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Tahoma;align=center;verticalAlign=middle;rounded=0;strokeColor=#a7a7a7;fillColor=#ffffff;movable=0;resizable=0;deletable=0;" value="" vertex="1">
+          <mxGeometry height="1035" width="956" x="1030" y="124" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_role0" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Tahoma;align=center;verticalAlign=middle;rounded=1;fillColor=#f5f5f5;strokeColor=#777777;fontSize=15;fontStyle=1;" value="เจ้าหน้าที่สหกรณ์" vertex="1">
+          <mxGeometry height="40" width="244" x="1086" y="189" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_role1" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Tahoma;align=center;verticalAlign=middle;rounded=1;fillColor=#f5f5f5;strokeColor=#777777;fontSize=15;fontStyle=1;" value="Excel" vertex="1">
+          <mxGeometry height="40" width="244" x="1386" y="189" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_lane1" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Tahoma;align=center;verticalAlign=middle;fillColor=#e2e2e2;strokeColor=none;movable=0;resizable=0;selectable=0;" value="" vertex="1">
+          <mxGeometry height="825" width="1" x="1358" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_role2" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Tahoma;align=center;verticalAlign=middle;rounded=1;fillColor=#f5f5f5;strokeColor=#777777;fontSize=15;fontStyle=1;" value="สมาชิก" vertex="1">
+          <mxGeometry height="40" width="244" x="1686" y="189" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_lane2" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Tahoma;align=center;verticalAlign=middle;fillColor=#e2e2e2;strokeColor=none;movable=0;resizable=0;selectable=0;" value="" vertex="1">
+          <mxGeometry height="825" width="1" x="1658" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_start" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Tahoma;align=center;verticalAlign=middle;fontSize=14;strokeColor=#444444;strokeWidth=1.2;fillColor=#ffffff;spacing=5;ellipse;fillColor=#f1f1f1;fontStyle=1;" value="เริ่มต้นปลายปี" vertex="1">
+          <mxGeometry height="50" width="148" x="1134" y="277" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_data" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Tahoma;align=center;verticalAlign=middle;fontSize=14;strokeColor=#444444;strokeWidth=1.2;fillColor=#ffffff;spacing=5;rounded=0;dashed=1;dashPattern=5 4;strokeColor=#777777;fillColor=#fafafa;" value="รวบรวมข้อมูลหุ้น&lt;br&gt;และดอกเบี้ยเงินกู้ที่จ่าย" vertex="1">
+          <mxGeometry height="74" width="236" x="1090" y="381" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_calc" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Tahoma;align=center;verticalAlign=middle;fontSize=14;strokeColor=#444444;strokeWidth=1.2;fillColor=#ffffff;spacing=5;rounded=0;" value="คำนวณปันผลและเฉลี่ยคืน&lt;br&gt;ด้วย Excel (ใช้เวลาราว 2 สัปดาห์)" vertex="1">
+          <mxGeometry height="74" width="236" x="1390" y="497" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_audit" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Tahoma;align=center;verticalAlign=middle;fontSize=14;strokeColor=#444444;strokeWidth=1.2;fillColor=#ffffff;spacing=5;rounded=0;dashed=1;dashPattern=5 4;strokeColor=#777777;fillColor=#fafafa;" value="ตรวจสอบยอดก่อนจ่าย" vertex="1">
+          <mxGeometry height="74" width="236" x="1090" y="613" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_error" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Tahoma;align=center;verticalAlign=middle;fontSize=14;strokeColor=#444444;strokeWidth=1.2;fillColor=#ffffff;spacing=5;rhombus;perimeter=rhombusPerimeter;fontSize=13;spacing=0;dashed=1;dashPattern=5 4;strokeColor=#777777;fillColor=#fafafa;" value="พบความคลาดเคลื่อน?" vertex="1">
+          <mxGeometry height="96" width="218" x="1099" y="718" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_supp" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Tahoma;align=center;verticalAlign=middle;fontSize=14;strokeColor=#444444;strokeWidth=1.2;fillColor=#ffffff;spacing=5;rounded=0;" value="กรณีเคยคำนวณผิด&lt;br&gt;สหกรณ์ต้องจ่ายเงินเพิ่ม" vertex="1">
+          <mxGeometry height="74" width="236" x="1390" y="729" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_pay" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Tahoma;align=center;verticalAlign=middle;fontSize=14;strokeColor=#444444;strokeWidth=1.2;fillColor=#ffffff;spacing=5;rounded=0;dashed=1;dashPattern=5 4;strokeColor=#777777;fillColor=#fafafa;" value="สมาชิกได้รับเงินปันผล&lt;br&gt;และเฉลี่ยคืน" vertex="1">
+          <mxGeometry height="74" width="236" x="1690" y="845" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_end" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Tahoma;align=center;verticalAlign=middle;fontSize=14;strokeColor=#444444;strokeWidth=1.2;fillColor=#ffffff;spacing=5;ellipse;fillColor=#f1f1f1;fontStyle=1;" value="สิ้นสุด" vertex="1">
+          <mxGeometry height="50" width="148" x="1734" y="973" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_edge0" edge="1" parent="1" source="p1_start" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#444444;strokeWidth=1.1;fontSize=13;fontFamily=Tahoma;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitDx=0;exitDy=0;entryDx=0;entryDy=0;" target="p1_data" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_edge1" edge="1" parent="1" source="p1_data" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#444444;strokeWidth=1.1;fontSize=13;fontFamily=Tahoma;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitDx=0;exitDy=0;entryDx=0;entryDy=0;" target="p1_calc" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1208" y="476" />
+              <mxPoint x="1508" y="476" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p1_edge2" edge="1" parent="1" source="p1_calc" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#444444;strokeWidth=1.1;fontSize=13;fontFamily=Tahoma;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitDx=0;exitDy=0;entryDx=0;entryDy=0;" target="p1_audit" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1508" y="592" />
+              <mxPoint x="1208" y="592" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p1_edge3" edge="1" parent="1" source="p1_audit" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#444444;strokeWidth=1.1;fontSize=13;fontFamily=Tahoma;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitDx=0;exitDy=0;entryDx=0;entryDy=0;" target="p1_error" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_edge4" edge="1" parent="1" source="p1_error" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#444444;strokeWidth=1.1;fontSize=13;fontFamily=Tahoma;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;entryX=0;entryY=0.5;exitDx=0;exitDy=0;entryDx=0;entryDy=0;" target="p1_supp" value="พบ">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_edge5" edge="1" parent="1" source="p1_error" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#444444;strokeWidth=1.1;fontSize=13;fontFamily=Tahoma;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitDx=0;exitDy=0;entryDx=0;entryDy=0;" target="p1_pay" value="ไม่พบ">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1208" y="829.5" />
+              <mxPoint x="1808" y="829.5" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p1_edge6" edge="1" parent="1" source="p1_supp" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#444444;strokeWidth=1.1;fontSize=13;fontFamily=Tahoma;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitDx=0;exitDy=0;entryDx=0;entryDy=0;" target="p1_pay" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1508" y="824" />
+              <mxPoint x="1808" y="824" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p1_edge7" edge="1" parent="1" source="p1_pay" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#444444;strokeWidth=1.1;fontSize=13;fontFamily=Tahoma;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitDx=0;exitDy=0;entryDx=0;entryDy=0;" target="p1_end" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="03 Loan Approval &amp; Guarantee" id="df23971512694a87">
+    <mxGraphModel dx="2397" dy="1405" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1336" pageHeight="1437" background="#ffffff" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Tahoma;align=center;verticalAlign=middle;text;strokeColor=none;fillColor=none;fontSize=25;fontStyle=1;" value="Loan Approval &amp; Guarantee — As-Is" vertex="1">
+          <mxGeometry height="44" width="1256" x="40" y="15" as="geometry" />
+        </mxCell>
+        <mxCell id="p0_bg" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Tahoma;align=center;verticalAlign=middle;rounded=0;strokeColor=#a7a7a7;fillColor=#ffffff;movable=0;resizable=0;deletable=0;" value="" vertex="1">
+          <mxGeometry height="1267" width="1256" x="40" y="124" as="geometry" />
+        </mxCell>
+        <mxCell id="p0_role0" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Tahoma;align=center;verticalAlign=middle;rounded=1;fillColor=#f5f5f5;strokeColor=#777777;fontSize=15;fontStyle=1;" value="สมาชิกผู้กู้" vertex="1">
+          <mxGeometry height="40" width="244" x="96" y="189" as="geometry" />
+        </mxCell>
+        <mxCell id="p0_role1" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Tahoma;align=center;verticalAlign=middle;rounded=1;fillColor=#f5f5f5;strokeColor=#777777;fontSize=15;fontStyle=1;" value="ผู้ค้ำ" vertex="1">
+          <mxGeometry height="40" width="244" x="396" y="189" as="geometry" />
+        </mxCell>
+        <mxCell id="p0_lane1" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Tahoma;align=center;verticalAlign=middle;fillColor=#e2e2e2;strokeColor=none;movable=0;resizable=0;selectable=0;" value="" vertex="1">
+          <mxGeometry height="1057" width="1" x="368" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="p0_role2" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Tahoma;align=center;verticalAlign=middle;rounded=1;fillColor=#f5f5f5;strokeColor=#777777;fontSize=15;fontStyle=1;" value="เจ้าหน้าที่สหกรณ์" vertex="1">
+          <mxGeometry height="40" width="244" x="696" y="189" as="geometry" />
+        </mxCell>
+        <mxCell id="p0_lane2" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Tahoma;align=center;verticalAlign=middle;fillColor=#e2e2e2;strokeColor=none;movable=0;resizable=0;selectable=0;" value="" vertex="1">
+          <mxGeometry height="1057" width="1" x="668" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="p0_role3" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Tahoma;align=center;verticalAlign=middle;rounded=1;fillColor=#f5f5f5;strokeColor=#777777;fontSize=15;fontStyle=1;" value="คณะกรรมการ" vertex="1">
+          <mxGeometry height="40" width="244" x="996" y="189" as="geometry" />
+        </mxCell>
+        <mxCell id="p0_lane3" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Tahoma;align=center;verticalAlign=middle;fillColor=#e2e2e2;strokeColor=none;movable=0;resizable=0;selectable=0;" value="" vertex="1">
+          <mxGeometry height="1057" width="1" x="968" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="p0_start" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Tahoma;align=center;verticalAlign=middle;fontSize=14;strokeColor=#444444;strokeWidth=1.2;fillColor=#ffffff;spacing=5;ellipse;fillColor=#f1f1f1;fontStyle=1;" value="เริ่มต้น" vertex="1">
+          <mxGeometry height="50" width="148" x="144" y="277" as="geometry" />
+        </mxCell>
+        <mxCell id="p0_form" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Tahoma;align=center;verticalAlign=middle;fontSize=14;strokeColor=#444444;strokeWidth=1.2;fillColor=#ffffff;spacing=5;rounded=0;" value="กรอกคำขอกู้เป็นกระดาษ" vertex="1">
+          <mxGeometry height="74" width="236" x="100" y="381" as="geometry" />
+        </mxCell>
+        <mxCell id="p0_find" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Tahoma;align=center;verticalAlign=middle;fontSize=14;strokeColor=#444444;strokeWidth=1.2;fillColor=#ffffff;spacing=5;rounded=0;" value="ตามหาผู้ค้ำด้วยตนเอง" vertex="1">
+          <mxGeometry height="74" width="236" x="100" y="497" as="geometry" />
+        </mxCell>
+        <mxCell id="p0_guarantee" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Tahoma;align=center;verticalAlign=middle;fontSize=14;strokeColor=#444444;strokeWidth=1.2;fillColor=#ffffff;spacing=5;rounded=0;dashed=1;dashPattern=5 4;strokeColor=#777777;fillColor=#fafafa;" value="ติดต่อและตกลงค้ำประกัน&lt;br&gt;ตามขั้นตอนเดิม" vertex="1">
+          <mxGeometry height="74" width="236" x="400" y="613" as="geometry" />
+        </mxCell>
+        <mxCell id="p0_receive" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Tahoma;align=center;verticalAlign=middle;fontSize=14;strokeColor=#444444;strokeWidth=1.2;fillColor=#ffffff;spacing=5;rounded=0;dashed=1;dashPattern=5 4;strokeColor=#777777;fillColor=#fafafa;" value="รับคำขอและตรวจเอกสาร" vertex="1">
+          <mxGeometry height="74" width="236" x="700" y="729" as="geometry" />
+        </mxCell>
+        <mxCell id="p0_forward" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Tahoma;align=center;verticalAlign=middle;fontSize=14;strokeColor=#444444;strokeWidth=1.2;fillColor=#ffffff;spacing=5;rounded=0;dashed=1;dashPattern=5 4;strokeColor=#777777;fillColor=#fafafa;" value="ส่งคำขอให้ผู้มีอำนาจพิจารณา" vertex="1">
+          <mxGeometry height="74" width="236" x="700" y="845" as="geometry" />
+        </mxCell>
+        <mxCell id="p0_review" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Tahoma;align=center;verticalAlign=middle;fontSize=14;strokeColor=#444444;strokeWidth=1.2;fillColor=#ffffff;spacing=5;rounded=0;dashed=1;dashPattern=5 4;strokeColor=#777777;fillColor=#fafafa;" value="พิจารณาคำขอกู้" vertex="1">
+          <mxGeometry height="74" width="236" x="1000" y="961" as="geometry" />
+        </mxCell>
+        <mxCell id="p0_delay" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Tahoma;align=center;verticalAlign=middle;fontSize=14;strokeColor=#444444;strokeWidth=1.2;fillColor=#ffffff;spacing=5;rounded=0;" value="สมาชิกใช้เวลารอผลอนุมัติ&lt;br&gt;ประมาณ 10 วัน" vertex="1">
+          <mxGeometry height="74" width="236" x="100" y="1077" as="geometry" />
+        </mxCell>
+        <mxCell id="p0_end" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Tahoma;align=center;verticalAlign=middle;fontSize=14;strokeColor=#444444;strokeWidth=1.2;fillColor=#ffffff;spacing=5;ellipse;fillColor=#f1f1f1;fontStyle=1;" value="สิ้นสุด" vertex="1">
+          <mxGeometry height="50" width="148" x="144" y="1205" as="geometry" />
+        </mxCell>
+        <mxCell id="p0_edge0" edge="1" parent="1" source="p0_start" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#444444;strokeWidth=1.1;fontSize=13;fontFamily=Tahoma;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitDx=0;exitDy=0;entryDx=0;entryDy=0;" target="p0_form" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p0_edge1" edge="1" parent="1" source="p0_form" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#444444;strokeWidth=1.1;fontSize=13;fontFamily=Tahoma;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitDx=0;exitDy=0;entryDx=0;entryDy=0;" target="p0_find" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p0_edge2" edge="1" parent="1" source="p0_find" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#444444;strokeWidth=1.1;fontSize=13;fontFamily=Tahoma;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitDx=0;exitDy=0;entryDx=0;entryDy=0;" target="p0_guarantee" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="218" y="592" />
+              <mxPoint x="518" y="592" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p0_edge3" edge="1" parent="1" source="p0_guarantee" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#444444;strokeWidth=1.1;fontSize=13;fontFamily=Tahoma;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitDx=0;exitDy=0;entryDx=0;entryDy=0;" target="p0_receive" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="518" y="708" />
+              <mxPoint x="818" y="708" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p0_edge4" edge="1" parent="1" source="p0_receive" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#444444;strokeWidth=1.1;fontSize=13;fontFamily=Tahoma;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitDx=0;exitDy=0;entryDx=0;entryDy=0;" target="p0_forward" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p0_edge5" edge="1" parent="1" source="p0_forward" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#444444;strokeWidth=1.1;fontSize=13;fontFamily=Tahoma;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitDx=0;exitDy=0;entryDx=0;entryDy=0;" target="p0_review" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="818" y="940" />
+              <mxPoint x="1118" y="940" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p0_edge6" edge="1" parent="1" source="p0_review" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#444444;strokeWidth=1.1;fontSize=13;fontFamily=Tahoma;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitDx=0;exitDy=0;entryDx=0;entryDy=0;" target="p0_delay" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1118" y="1056" />
+              <mxPoint x="218" y="1056" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p0_edge7" edge="1" parent="1" source="p0_delay" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#444444;strokeWidth=1.1;fontSize=13;fontFamily=Tahoma;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitDx=0;exitDy=0;entryDx=0;entryDy=0;" target="p0_end" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="04 Loan Management" id="4197fde616494120">
+    <mxGraphModel dx="2209" dy="1295" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1036" pageHeight="1321" background="#ffffff" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Tahoma;align=center;verticalAlign=middle;text;strokeColor=none;fillColor=none;fontSize=25;fontStyle=1;" value="Loan Management — As-Is" vertex="1">
+          <mxGeometry height="44" width="956" x="40" y="15" as="geometry" />
+        </mxCell>
+        <mxCell id="p0_bg" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Tahoma;align=center;verticalAlign=middle;rounded=0;strokeColor=#a7a7a7;fillColor=#ffffff;movable=0;resizable=0;deletable=0;" value="" vertex="1">
+          <mxGeometry height="1151" width="956" x="40" y="124" as="geometry" />
+        </mxCell>
+        <mxCell id="p0_role0" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Tahoma;align=center;verticalAlign=middle;rounded=1;fillColor=#f5f5f5;strokeColor=#777777;fontSize=15;fontStyle=1;" value="สมาชิกผู้กู้" vertex="1">
+          <mxGeometry height="40" width="244" x="96" y="189" as="geometry" />
+        </mxCell>
+        <mxCell id="p0_role1" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Tahoma;align=center;verticalAlign=middle;rounded=1;fillColor=#f5f5f5;strokeColor=#777777;fontSize=15;fontStyle=1;" value="เจ้าหน้าที่สหกรณ์" vertex="1">
+          <mxGeometry height="40" width="244" x="396" y="189" as="geometry" />
+        </mxCell>
+        <mxCell id="p0_lane1" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Tahoma;align=center;verticalAlign=middle;fillColor=#e2e2e2;strokeColor=none;movable=0;resizable=0;selectable=0;" value="" vertex="1">
+          <mxGeometry height="941" width="1" x="368" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="p0_role2" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Tahoma;align=center;verticalAlign=middle;rounded=1;fillColor=#f5f5f5;strokeColor=#777777;fontSize=15;fontStyle=1;" value="ระบบเดิม" vertex="1">
+          <mxGeometry height="40" width="244" x="696" y="189" as="geometry" />
+        </mxCell>
+        <mxCell id="p0_lane2" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Tahoma;align=center;verticalAlign=middle;fillColor=#e2e2e2;strokeColor=none;movable=0;resizable=0;selectable=0;" value="" vertex="1">
+          <mxGeometry height="941" width="1" x="668" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="p0_start" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Tahoma;align=center;verticalAlign=middle;fontSize=14;strokeColor=#444444;strokeWidth=1.2;fillColor=#ffffff;spacing=5;ellipse;fillColor=#f1f1f1;fontStyle=1;" value="หลังพิจารณาเงินกู้" vertex="1">
+          <mxGeometry height="50" width="148" x="144" y="277" as="geometry" />
+        </mxCell>
+        <mxCell id="p0_contract" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Tahoma;align=center;verticalAlign=middle;fontSize=14;strokeColor=#444444;strokeWidth=1.2;fillColor=#ffffff;spacing=5;rounded=0;dashed=1;dashPattern=5 4;strokeColor=#777777;fillColor=#fafafa;" value="จัดทำและบันทึกสัญญา&lt;br&gt;รวมทั้งการจ่ายเงินกู้" vertex="1">
+          <mxGeometry height="74" width="236" x="400" y="381" as="geometry" />
+        </mxCell>
+        <mxCell id="p0_store" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Tahoma;align=center;verticalAlign=middle;fontSize=14;strokeColor=#444444;strokeWidth=1.2;fillColor=#ffffff;spacing=5;rounded=0;dashed=1;dashPattern=5 4;strokeColor=#777777;fillColor=#fafafa;" value="เก็บข้อมูลสัญญาและยอดหนี้&lt;br&gt;ในโปรแกรมเดิม" vertex="1">
+          <mxGeometry height="74" width="236" x="700" y="497" as="geometry" />
+        </mxCell>
+        <mxCell id="p0_track" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Tahoma;align=center;verticalAlign=middle;fontSize=14;strokeColor=#444444;strokeWidth=1.2;fillColor=#ffffff;spacing=5;rounded=0;dashed=1;dashPattern=5 4;strokeColor=#777777;fillColor=#fafafa;" value="ติดตามยอดหนี้และการชำระ&lt;br&gt;ของแต่ละสัญญา" vertex="1">
+          <mxGeometry height="74" width="236" x="400" y="613" as="geometry" />
+        </mxCell>
+        <mxCell id="p0_request" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Tahoma;align=center;verticalAlign=middle;fontSize=14;strokeColor=#444444;strokeWidth=1.2;fillColor=#ffffff;spacing=5;rounded=0;dashed=1;dashPattern=5 4;strokeColor=#777777;fillColor=#fafafa;" value="สอบถามยอดหรือขอชำระเพิ่มเติม" vertex="1">
+          <mxGeometry height="74" width="236" x="100" y="729" as="geometry" />
+        </mxCell>
+        <mxCell id="p0_settle" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Tahoma;align=center;verticalAlign=middle;fontSize=14;strokeColor=#444444;strokeWidth=1.2;fillColor=#ffffff;spacing=5;rounded=0;dashed=1;dashPattern=5 4;strokeColor=#777777;fillColor=#fafafa;" value="ปรับยอดตามรายการที่ดำเนินการ&lt;br&gt;หรือปิดสัญญาตามขั้นตอนเดิม" vertex="1">
+          <mxGeometry height="74" width="236" x="400" y="845" as="geometry" />
+        </mxCell>
+        <mxCell id="p0_update" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Tahoma;align=center;verticalAlign=middle;fontSize=14;strokeColor=#444444;strokeWidth=1.2;fillColor=#ffffff;spacing=5;rounded=0;dashed=1;dashPattern=5 4;strokeColor=#777777;fillColor=#fafafa;" value="จัดเก็บข้อมูลยอดคงเหลือ&lt;br&gt;และสถานะสัญญา" vertex="1">
+          <mxGeometry height="74" width="236" x="700" y="961" as="geometry" />
+        </mxCell>
+        <mxCell id="p0_end" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Tahoma;align=center;verticalAlign=middle;fontSize=14;strokeColor=#444444;strokeWidth=1.2;fillColor=#ffffff;spacing=5;ellipse;fillColor=#f1f1f1;fontStyle=1;" value="สิ้นสุด" vertex="1">
+          <mxGeometry height="50" width="148" x="744" y="1089" as="geometry" />
+        </mxCell>
+        <mxCell id="p0_edge0" edge="1" parent="1" source="p0_start" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#444444;strokeWidth=1.1;fontSize=13;fontFamily=Tahoma;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitDx=0;exitDy=0;entryDx=0;entryDy=0;" target="p0_contract" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="218" y="354" />
+              <mxPoint x="518" y="354" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p0_edge1" edge="1" parent="1" source="p0_contract" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#444444;strokeWidth=1.1;fontSize=13;fontFamily=Tahoma;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitDx=0;exitDy=0;entryDx=0;entryDy=0;" target="p0_store" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="518" y="476" />
+              <mxPoint x="818" y="476" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p0_edge2" edge="1" parent="1" source="p0_store" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#444444;strokeWidth=1.1;fontSize=13;fontFamily=Tahoma;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitDx=0;exitDy=0;entryDx=0;entryDy=0;" target="p0_track" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="818" y="592" />
+              <mxPoint x="518" y="592" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p0_edge3" edge="1" parent="1" source="p0_track" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#444444;strokeWidth=1.1;fontSize=13;fontFamily=Tahoma;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitDx=0;exitDy=0;entryDx=0;entryDy=0;" target="p0_request" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="518" y="708" />
+              <mxPoint x="218" y="708" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p0_edge4" edge="1" parent="1" source="p0_request" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#444444;strokeWidth=1.1;fontSize=13;fontFamily=Tahoma;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitDx=0;exitDy=0;entryDx=0;entryDy=0;" target="p0_settle" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="218" y="824" />
+              <mxPoint x="518" y="824" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p0_edge5" edge="1" parent="1" source="p0_settle" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#444444;strokeWidth=1.1;fontSize=13;fontFamily=Tahoma;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitDx=0;exitDy=0;entryDx=0;entryDy=0;" target="p0_update" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="518" y="940" />
+              <mxPoint x="818" y="940" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p0_edge6" edge="1" parent="1" source="p0_update" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#444444;strokeWidth=1.1;fontSize=13;fontFamily=Tahoma;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitDx=0;exitDy=0;entryDx=0;entryDy=0;" target="p0_end" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
